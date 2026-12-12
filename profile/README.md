@@ -18,11 +18,11 @@
 
 brash wraps the shell you already use (bash, zsh, fish) and gives it a bar at the bottom of the terminal: git state, themes, history with results, command blocks and completion that knows your tools.
 
-One static binary for Linux and macOS. MIT licensed.
+One static binary for Linux and macOS. Licensed MIT or Apache-2.0.
 
 [![CI](https://github.com/qtx-es/brash/actions/workflows/ci.yml/badge.svg)](https://github.com/qtx-es/brash/actions/workflows/ci.yml)
 [![crates.io](https://img.shields.io/crates/v/brash-cli?color=4fe3ee&label=crates.io)](https://crates.io/crates/brash-cli)
-[![License: MIT](https://img.shields.io/badge/license-MIT-a48cf2)](https://github.com/qtx-es/brash/blob/main/LICENSE)
+[![License: MIT or Apache-2.0](https://img.shields.io/badge/license-MIT%20or%20Apache--2.0-a48cf2)](https://github.com/qtx-es/brash#license)
 
 **[Website](https://brash.qtx.es)** · **[Install](https://brash.qtx.es/#install)** · **[Guide](https://github.com/qtx-es/brash/blob/main/GUIDE.md)** · **[Changelog](https://brash.qtx.es/changelog.html)**
 
