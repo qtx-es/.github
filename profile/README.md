@@ -41,6 +41,38 @@ curl -fsSL https://brash.qtx.es/install.sh | sh
 
 <br>
 
+<table>
+<tr>
+<td width="46%" valign="top">
+
+<a href="https://noventa.qtx.es"><img src="https://raw.githubusercontent.com/qtx-es/noventa/main/docs/icon.svg" alt="Noventa" height="48"></a>
+
+**Noventa, a workout diary.**
+
+For following P90X: what is due today, what you did last time and whether it is working.
+
+An Android app that works offline, with an optional server of your own. Licensed MIT or Apache-2.0.
+
+[![Android 9+](https://img.shields.io/badge/Android-9%2B-3DDC84?logo=android&logoColor=white)](https://noventa.qtx.es/#install)
+[![Release](https://img.shields.io/github/v/release/qtx-es/noventa?color=e5431c&label=release)](https://github.com/qtx-es/noventa/releases/latest)
+[![License: MIT or Apache-2.0](https://img.shields.io/badge/license-MIT%20or%20Apache--2.0-a48cf2)](https://github.com/qtx-es/noventa#%EF%B8%8F-licence)
+
+**[Website](https://noventa.qtx.es)** · **[Download](https://github.com/qtx-es/noventa/releases/latest/download/noventa.apk)** · **[Your own server](https://github.com/qtx-es/noventa#%EF%B8%8F-your-own-server-optional)**
+
+<sub>Not affiliated with, sponsored or endorsed by BODi (Beachbody). P90X is a trademark of its owner.</sub>
+
+</td>
+<td width="54%" valign="top" align="center">
+
+<a href="https://noventa.qtx.es"><img src="https://raw.githubusercontent.com/qtx-es/noventa/main/docs/calendar.png" alt="Noventa: the calendar with today's session" width="180"></a>&nbsp;
+<a href="https://noventa.qtx.es"><img src="https://raw.githubusercontent.com/qtx-es/noventa/main/docs/day.png" alt="Noventa: logging reps and weights" width="180"></a>
+
+</td>
+</tr>
+</table>
+
+<br>
+
 ## Small on purpose
 
 <table>
@@ -73,7 +105,7 @@ Simple architectures, minimal data and tools we can maintain for years rather th
 
 <div align="center">
 
-[**qtx.es**](https://qtx.es) · [**brash.qtx.es**](https://brash.qtx.es) · [**crates.io**](https://crates.io/crates/brash-cli)
+[**qtx.es**](https://qtx.es) · [**brash.qtx.es**](https://brash.qtx.es) · [**noventa.qtx.es**](https://noventa.qtx.es) · [**crates.io**](https://crates.io/crates/brash-cli)
 
 <sub>© 2026 qtx</sub>
 
